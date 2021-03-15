@@ -1,0 +1,1 @@
+Mengetahui Bagaimana Cara Data yang ingin diketahui dikumpulkan
