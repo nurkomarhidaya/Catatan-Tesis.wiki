@@ -1,1 +1,0 @@
-Bahan-bahan yang memadai
