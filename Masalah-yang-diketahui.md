@@ -1,0 +1,1 @@
+ Masalah yang diketahui, Sesuatu yang dekat dihati Peneliti
