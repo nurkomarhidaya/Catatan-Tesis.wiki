@@ -2,6 +2,12 @@ Penelitian adalah upaya untuk mencari tahu atau temuan yang ingin diketahui oleh
 
 Metode ilmiah adalah langkah yang ditempuh berdasarkan tata cara ilmiah. Ciri sistematika ilmiahnya harus meliputi: masalah yang ingin diketahui itu ada berupa sesuatu yang dekat dihati peneliti dan memiliki bahan-bahan kajian yang memadai, informasi yang ingin diketahui didukung dengan ketersediaan data, bagaimana (cara) data yang diperlukan dikumpulkan dan bagaimana mempelajari data pendukung, bagaimana metode mengolah data, bagaimana cara membahas hasil penelitian dan menafsirkan data yang telah diolah, bagaimana menarik kesimpulan dan mengajukan saran.
 
+ISO ( International Standard Organization atau International Organization for Standardization ) adalah Organisasi non pemerinitah yang menetapkan standar yang berlaku secara international bagi berbagai jenis industri.
+
+ISO/IEC 27000 Series Merupakan panduan international (ISO) tentang pengendalian dan rekomendasi bagi suatu organisasi dalam mengelola Keamanan Informasi.
+
+Keamanan adalah Sesuatu yang dilakukan sebagai upaya untuk menjaga agar tidak terjadi hal-hal yang tidak dikehendaki. misalnya kerusakan, kehilangan, maupun ganguan, baik yang disebabkan oleh kejahatan, kelalaian, maupun tindakan-tindakan lain yang dapat mengakibatkan dampak buruk bagi suatu objek.
+
 
 Rencana Judul Tesis
 1. Analisis Dan Perancangan Sistem Manajemen Keamanan Informasi  (SMKI) Pada PT Indoguna Utama Menggunakan ISO 27001:2013
