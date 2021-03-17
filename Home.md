@@ -4,5 +4,5 @@ Metode ilmiah adalah langkah yang ditempuh berdasarkan tata cara ilmiah. Ciri si
 
 
 Rencana Judul Tesis
-1. Analisis Dan Perancangan SKMI Pada PT Indoguna Utama Menggunakan ISO 27001:2013
+1. Analisis Dan Perancangan Sistem Manajemen Keamanan Informasi  (SMKI) Pada PT Indoguna Utama Menggunakan ISO 27001:2013
 2. 
