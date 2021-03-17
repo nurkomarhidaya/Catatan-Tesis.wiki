@@ -20,6 +20,8 @@ Klasifikasi adalah proses penentuan indikator nilai, indikator kepekaan (sensiti
 
 PSMKI merupakan kependekan dari "Pedoman Sistem Keamanan Informasi" yang merupakan suatu set dokument yang terdiri dari manual kualitas keamanan informasi, standar keamanan informasi, prosedur keamanan informasi, intruksi kerja keamanan informasi dan formulir keamanan informasi
 
+Sistem Informasi adalah suatu sistem terpadu yang terdiri dari perangkat keras (hardware), sistem aplikasi (software/application), jaringan komunikasi, sumber-sumber data, sumber daya manusia ( brainware ), serta mekanisme yang mengumpulkan, mentranformasikan dan menyebarkan informasi dalam suatu organisasi.
+
 
 Rencana Judul Tesis
 1. Analisis Dan Perancangan Sistem Manajemen Keamanan Informasi  (SMKI) Pada PT Indoguna Utama Menggunakan ISO 27001:2013
